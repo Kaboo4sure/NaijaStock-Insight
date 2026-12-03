@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T14:14:21.063493+00:00",
-  "latest_stock_date": "2026-12-02",
+  "generated_at": "2026-12-03T18:33:04.368252+00:00",
+  "latest_stock_date": "2026-12-03",
   "latest_signal_date": "2026-11-27",
-  "stock_records": 38149,
+  "stock_records": 38164,
   "signal_records": 5331,
   "historical_source": "Favourboi/nigerian-inflation-stock-analysis",
   "chart_rows_per_ticker": 260
